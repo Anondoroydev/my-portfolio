@@ -1,0 +1,76 @@
+[
+  {
+    "id": 1,
+    "name": "Special Birthday | Event Management | JobHive Hiring Agency Platform",
+    "images": "https://i.ibb.co/6kLHbqH/Screenshot-2024-10-25-200015.png",
+    "image": "https://i.ibb.co/6kLHbqH/Screenshot-2024-10-25-200015.png",
+    "stack": [
+      "React Js",
+      "DaisyUi",
+      "Tailwind CSS",
+      "Node.js",
+      "Firebase"
+    ],
+    "description": "This project combines three platforms into one showcase:\n\n1. **Special Birthday** – A birthday event planning app with invite system, countdown timer, and personalized wishes.\n2. **Event Management** – A full-featured event planner for weddings, corporate events, and cultural programs.\n3. **JobHive Hiring Agency Platform** – A hiring and communication platform for job seekers and recruiters to interact, post jobs, and conduct interviews.",
+    "liveLink": "https://event-mangment-hazel.vercel.app",
+    "github": "https://github.com/Anondoraydev/event-mangment",
+    "challenges": "Handling multiple user roles across three different types of apps, ensuring secure API access and proper role-based functionality.",
+    "improvements": "Role-based access, Firebase live updates, WebSocket integration, and secured API with JWT for all platforms have been implemented to ensure a robust and real-time experience."
+  },
+  {
+    "id": 2,
+    "name": "My Awesome Shop",
+    "images": "https://i.ibb.co/KpNgPw7t/Screenshot-2025-06-09-112546.png",
+    "image": "https://i.ibb.co/KpNgPw7t/Screenshot-2025-06-09-112546.png",
+    "stack": [
+      "React.js",
+      "Redux",
+      "Tailwind CSS",
+      "Node.js",
+      "Stripe API"
+    ],
+    "description": "This is a full-featured e-commerce website where users can browse products, add items to cart, and securely checkout using Stripe payment gateway. Admins can add, update, or delete products and manage orders.",
+    "liveLink": "https://glorebd-repo.vercel.app/",
+    "github": "https://github.com/Anondoraydev/glorebd-repo",
+    "challenges": "Implementing secure payment integration and managing complex state with Redux were the major challenges.",
+    "improvements": "Added JWT authentication for users and admins, optimized product filtering and search for better UX."
+  },
+  {
+    "id": 3,
+    "name": "E-commerce Website",
+    "image": "https://i.ibb.co.com/JjLRPvzQ/Screenshot-2025-08-13-214136.png",
+    "stack": [
+      "React Js",
+      "DaisyUi",
+      "Tailwind CSS",
+      "Express.js",
+      "Node.js",
+      "MongoDB",
+      "Firebase"
+    ],
+    "description": "A complete e-commerce platform where users can browse products, add them to cart, and checkout securely. Admins can manage product inventory, process orders, and monitor sales performance.",
+    "liveLink": "https://e-commerce-repo.netlify.app/",
+    "github": "https://github.com/Anondoraydev/E-commerce-site",
+    "challenges": "Building a scalable API for managing products, orders, and user authentication was a challenging part.",
+    "improvements": "Implemented JWT authentication, role-based access for admins, and optimized backend queries for faster performance."
+  },
+  {
+    "id": 4,
+    "name": "E-commerce React Project",
+    "image": "https://i.ibb.co.com/twpRXStd/Screenshot-2024-10-25-200015.png",
+    "stack": [
+      "React Js",
+      "DaisyUi",
+      "Tailwind CSS",
+      "Express.js",
+      "Node.js",
+      "MongoDB",
+      "Firebase"
+    ],
+    "description": "An e-commerce site built with React and Express.js, allowing users to browse products, search, filter, and make purchases. Admins can upload new products and manage existing listings.",
+    "liveLink": "https://e-commerce-react-repo.vercel.app/",
+    "github": "https://github.com/Anondoraydev/e-commerce-react-repo",
+    "challenges": "Integrating search and filter features with MongoDB while keeping the UI fast and responsive.",
+    "improvements": "Added a feedback form for customer reviews and improved product listing performance."
+  }
+]
